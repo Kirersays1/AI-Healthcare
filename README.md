@@ -5,8 +5,6 @@
 <img src= "docs/public/assets/healthbook.svg">
 </h1>
 
-<h4 align="center">A hybrid Network Intrusion Detection System (NIDS) written in Python.</h4>
-
 This repo serves as a curated library of experiments, deep learning models, and data science workflows applied to healthcare. Each notebook is **self-contained** and designed to function as a technical reference for research papers, blog posts, and clinical AI demonstrations.
 
 ## Cloud-Native Execution
